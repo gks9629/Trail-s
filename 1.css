@@ -1,0 +1,287 @@
+
+/* ABOUT SECTION */
+
+.about-section {
+  position: relative;
+  padding: 100px 5%;
+  overflow: hidden;
+  color: #f5f8ff;
+  background:
+    radial-gradient(circle at 10% 10%, #123b70 0%, transparent 25%),
+    radial-gradient(circle at 90% 50%, #092b4b 0%, transparent 30%),
+    #050c19;
+  font-family: 'Inter', sans-serif;
+}
+
+.about-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-tag {
+  display: inline-block;
+  padding: 9px 25px;
+  border: 1px solid #27baff;
+  border-radius: 30px;
+  color: #35bdff;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.about-heading h2 {
+  font-size: clamp(30px, 4vw, 48px);
+  margin: 18px 0 8px;
+}
+
+.about-heading h2 span,
+.about-content h3 span {
+  color: #32baff;
+}
+
+.about-heading p {
+  color: #b5c9e5;
+  letter-spacing: 2px;
+}
+
+/* MAIN LAYOUT */
+
+.about-container {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 65px;
+  align-items: center;
+}
+
+/* PROFILE IMAGE */
+
+.about-image {
+  position: relative;
+  height: 490px;
+  border-radius: 30px;
+  overflow: visible;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 30px;
+  border: 1px solid #399dff;
+  box-shadow: 0 0 45px #087bff35;
+}
+
+.education-badge {
+  position: absolute;
+  top: 25px;
+  left: -35px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  background: rgba(12, 49, 88, 0.85);
+  border: 1px solid #42baff;
+  border-radius: 18px;
+  backdrop-filter: blur(18px);
+}
+
+.education-badge span {
+  font-size: 27px;
+}
+
+.education-badge strong,
+.education-badge small {
+  display: block;
+}
+
+.education-badge small {
+  color: #a9c9e9;
+  margin-top: 4px;
+}
+
+/* ABOUT CONTENT */
+
+.about-content h3 {
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+.about-content > p {
+  color: #d0d9e8;
+  font-size: 16px;
+  line-height: 1.85;
+  margin-bottom: 20px;
+}
+
+/* CAREER CARD */
+
+.career-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #168de8;
+  border-radius: 22px;
+  background: linear-gradient(
+    110deg,
+    rgba(13, 83, 145, .45),
+    rgba(12, 29, 55, .8)
+  );
+  backdrop-filter: blur(20px);
+}
+
+.career-icon {
+  font-size: 32px;
+}
+
+.career-card strong {
+  color: #38baff;
+}
+
+.career-card p {
+  margin-top: 7px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.arrow {
+  margin-left: auto;
+  font-size: 25px;
+  color: #42baff;
+}
+
+/* BOTTOM CARDS */
+
+.about-cards {
+  max-width: 1400px;
+  margin: 55px auto 35px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.about-card {
+  padding: 25px 22px;
+  min-height: 185px;
+  border-radius: 22px;
+  border: 1px solid rgba(65, 166, 255, .4);
+  background: rgba(16, 40, 72, .48);
+  backdrop-filter: blur(18px);
+  transition: .35s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+  border-color: #39baff;
+  box-shadow: 0 10px 35px #078bff25;
+}
+
+.card-icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.about-card h4 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.about-card p {
+  color: #b9c9df;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* FOOTER BAR */
+
+.about-footer {
+  max-width: 1450px;
+  margin: auto;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  border-radius: 35px;
+  border: 1px solid #1764a0;
+  background: rgba(9, 29, 54, .7);
+  backdrop-filter: blur(20px);
+}
+
+.footer-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 8px;
+}
+
+.footer-item > span {
+  font-size: 30px;
+}
+
+.footer-item small,
+.footer-item strong {
+  display: block;
+}
+
+.footer-item small {
+  color: #37baff;
+  margin-bottom: 7px;
+}
+
+.footer-item strong {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-image {
+    max-width: 480px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .about-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-footer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .about-section {
+    padding: 70px 20px;
+  }
+
+  .about-image {
+    height: 380px;
+  }
+
+  .education-badge {
+    left: -8px;
+  }
+
+  .about-content h3 {
+    font-size: 27px;
+  }
+
+  .about-cards,
+  .about-footer {
+    grid-template-columns: 1fr;
+  }
+
+  .about-footer {
+    border-radius: 22px;
+  }
+}
