@@ -38,6 +38,19 @@
   color: #32baff;
 }
 
+
+.about-hidden {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.about-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
 .about-heading p {
   color: #b5c9e5;
   letter-spacing: 2px;
