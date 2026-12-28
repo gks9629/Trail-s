@@ -298,3 +298,57 @@
     border-radius: 22px;
   }
 }
+
+
+/* PREMIUM ABOUT SECTION OVERRIDE */
+
+#about.about-section {
+  background:
+    radial-gradient(ellipse at 10% 10%, #123b70 0%, transparent 35%),
+    radial-gradient(ellipse at 90% 80%, #07365b 0%, transparent 35%),
+    #050c19 !important;
+
+  color: #f5f8ff !important;
+  padding: 100px 5%;
+  isolation: isolate;
+}
+
+#about .about-heading h2,
+#about .about-content h3,
+#about .about-card h4 {
+  color: #ffffff !important;
+}
+
+#about .about-heading h2 span,
+#about .about-content h3 span {
+  color: #36baff !important;
+}
+
+#about .about-content p,
+#about .about-card p {
+  color: #c5d5e9 !important;
+}
+
+#about .about-card,
+#about .career-card,
+#about .about-footer {
+  background: rgba(15, 39, 72, 0.65) !important;
+  border: 1px solid rgba(57, 177, 255, 0.45);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  color: #ffffff;
+}
+
+#about .about-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0, 145, 255, .2);
+}
+
+#about .about-footer strong {
+  color: #ffffff;
+}
+
+#about .about-footer small {
+  color: #39baff;
+}
+
